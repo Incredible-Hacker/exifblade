@@ -1,0 +1,2 @@
+[console_scripts]
+exifblade = exifblade.cli:main
